@@ -1,0 +1,14 @@
+{
+  "name": "intrinsic-core",
+  "displayName": "Intrinsic Core",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "description": "Develop robotics solutions on Intrinsic Core combining 6-axis force-torque control (ICON real-time admittance, taring, MakeContact, compliant insertion) and 3D perception (SAM 3, FoundationStereo, FoundationPose, camera calibration, SBL Behavior Trees).",
+  "homepage": "https://github.com/intrinsic-ai/intrinsic-core",
+  "repository": "https://github.com/mirkow/intrinsic-core-antigravity-plugin",
+  "suggestedPrompts": [
+    "Build an Intrinsic Core Behavior Tree that localizes a part with FoundationPose and seats it compliantly using move_to_contact",
+    "Author a stateless ICON force-controlled skill with F/T taring, MakeContact admittance, and settle verification",
+    "Configure HalForceTorqueSensorPart, calibrate the camera to the robot, and validate in Gazebo sim before real hardware"
+  ]
+}
