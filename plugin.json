@@ -1,9 +1,9 @@
 {
   "name": "intrinsic-core",
   "displayName": "Intrinsic Core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "logo": "assets/logo.png",
-  "description": "Develop robotics solutions on Intrinsic Core combining 6-axis force-torque control (ICON real-time admittance, taring, MakeContact, compliant insertion) and 3D perception (SAM 3, FoundationStereo, FoundationPose, camera calibration, SBL Behavior Trees).",
+  "description": "Develop robotics solutions on Intrinsic Core combining workcell digital twin building (wrist RGB/RGB-D cameras or cell photos -> SceneObject SDF + ObjectWorldUpdates), 6-axis force-torque control (ICON real-time admittance, taring, MakeContact, compliant insertion), and 3D perception (SAM 3, FoundationStereo, FoundationPose, camera calibration, SBL Behavior Trees).",
   "homepage": "https://github.com/intrinsic-ai/intrinsic-core",
   "repository": "https://github.com/mirkow/intrinsic-core-antigravity-plugin",
   "suggestedPrompts": [
